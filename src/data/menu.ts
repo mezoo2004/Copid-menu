@@ -130,6 +130,20 @@ export const products: Product[] = [
     available: true,
   },
   {
+    id: 'grilled-chicken',
+    categoryId: 'burgers',
+    name: { ar: 'جريلد تشكن', en: 'Grilled Chicken' },
+    description: {
+      ar: 'صدور دجاج مشوي 110غ، خس، جبنة شيدر، جبنة مونتري جاك، وصوص مايو.',
+      en: '110g grilled chicken breast, lettuce, cheddar cheese, Monterey Jack cheese, and mayo sauce.',
+    },
+    image: '/images/products/grilled-chicken.jpg',
+    calories: null,
+    price: 22,
+    mealPrice: 30,
+    available: true,
+  },
+  {
     id: 'smoky-wings',
     categoryId: 'sides',
     name: { ar: 'سموكي وينقز', en: 'Smoky Wings' },
