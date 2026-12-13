@@ -170,6 +170,19 @@ export const products: Product[] = [
     available: true,
   },
   {
+    id: 'chicken-bites',
+    categoryId: 'sides',
+    name: { ar: 'تشكن بايتس', en: 'Chicken Bites' },
+    description: {
+      ar: '7 قطع دجاج، صوص بافلو، شمندر مقلي، بطاطس مقلي، الصوص الخاص، وليمون أخضر فيتنامي.',
+      en: '7 chicken pieces, Buffalo sauce, fried beetroot, fries, special sauce, and Vietnamese lime.',
+    },
+    image: '/images/products/chicken-bites.jpg',
+    calories: null,
+    price: 17,
+    available: true,
+  },
+  {
     id: 'c-fries',
     categoryId: 'sides',
     name: { ar: 'سي فرايز', en: 'C Fries' },
